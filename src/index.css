@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #7f5539;
+  --color-primary-2: #b68b61;
+
+  --color-stroke: #eeeeee;
+  --color-description: #8c8377;
+  --color-disabled: #a8a29e;
+
+  --color-background: #fffcf7;
+  --color-text: #33312f;
+
+  --color-blue: #007aff;
+
+  --color-icon: #929292;
+
+  --color-success: #34c759;
+  --color-error: #ff383c;
+  --color-warning: #fda516;
+}
+
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear {
+  display: none;
+}
